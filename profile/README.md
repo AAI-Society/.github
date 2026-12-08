@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://advancedaisociety.org"><img alt="Website" src="https://img.shields.io/badge/advancedaisociety.org-0A0A0A?style=for-the-badge&logoColor=CFFF04"></a>
-  <a href="https://github.com/AAI-Society/demos"><img alt="Watch the demos" src="https://img.shields.io/badge/watch%20the%20demos-CFFF04?style=for-the-badge&labelColor=0A0A0A"></a>
+  <a href="https://aai-society.github.io/demos/"><img alt="Watch the demos" src="https://img.shields.io/badge/watch%20the%20demos-CFFF04?style=for-the-badge&labelColor=0A0A0A"></a>
   <a href="https://advancedaisociety.org/join"><img alt="Get involved" src="https://img.shields.io/badge/get%20involved-0A0A0A?style=for-the-badge"></a>
 </p>
 
@@ -83,6 +83,7 @@ reference verifier.
     <img alt="Watch the three-minute demo reel" src="https://raw.githubusercontent.com/AAI-Society/demos/main/assets/reel-poster.png" width="760">
   </a>
   <br>
+  <a href="https://aai-society.github.io/demos/"><b>Interactive demo site</b></a> ·
   <a href="https://github.com/AAI-Society/demos"><b>Eight working demos</b></a> ·
   <a href="https://github.com/AAI-Society/demos/releases/latest/download/aais-demo-reel.mp4"><b>Three-minute reel</b></a>
 </p>
