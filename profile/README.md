@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://advancedaisociety.org"><img alt="Website" src="https://img.shields.io/badge/advancedaisociety.org-0A0A0A?style=for-the-badge&logoColor=CFFF04"></a>
   <a href="https://aai-society.github.io/demos/"><img alt="Watch the demos" src="https://img.shields.io/badge/watch%20the%20demos-CFFF04?style=for-the-badge&labelColor=0A0A0A"></a>
-  <a href="https://advancedaisociety.org/proof-of-control#founding-contributors"><img alt="Get involved" src="https://img.shields.io/badge/get%20involved-0A0A0A?style=for-the-badge"></a>
+  <a href="https://advancedaisociety.org/proof-of-control#contributors"><img alt="Get involved" src="https://img.shields.io/badge/get%20involved-0A0A0A?style=for-the-badge"></a>
 </p>
 
 ---
@@ -124,7 +124,7 @@ Our standards, tools, guides and open research questions, by domain of the Proof
 
 ## Get involved
 
-- **Individuals:** become a [Founding Contributor](https://advancedaisociety.org/proof-of-control#founding-contributors) to Proof-of-Control, at no cost
+- **Individuals:** become a [Founding Contributor](https://advancedaisociety.org/proof-of-control#contributors) to Proof-of-Control, at no cost
 - **Organizations, funders, and partners:** [request a briefing](https://advancedaisociety.org/briefing) or [contact us](https://advancedaisociety.org/contact)
 - **Builders:** pick an open question from the [research roadmap](https://github.com/AAI-Society/poc-research-roadmap), or open an issue on any repository
 
